@@ -11,6 +11,6 @@
 | 7 | A user should be able to post pictures| High   | none     |
 | 8 | A user should be able to post text| High   | none     |
 | 9 | A user should be able to post videos| High   | none     |
-| 10 | A user should be able to interact with other's posts| High   | none     |
+| 10 | A user should be able to view other's posts| High   | none     |
 | 11 | A user should be able to like other's posts| High   | none     |
 | 12 | A user should be able to share other's posts| High   | none     |
